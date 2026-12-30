@@ -1,0 +1,7 @@
+Order,Branch,Sales,Units
+A01,Alexandria,120,3
+A02,Cairo,150,4
+A03,Alexandria,90,2
+A04,Cairo,110,3
+A05,Alexandria,,2
+A06,Cairo,130,4
